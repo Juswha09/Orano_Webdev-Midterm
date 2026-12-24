@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - QuietSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body class="form-page">
+    <div class="form-box">
+        <a href="../index.html">← Back Home</a>
+        <h1>Welcome Back</h1>
+        <p>Login to your account.</p>
+        <div>
+            <label>Username</label>
+            <input type="text" id="login-user" required>
+            <label>Password</label>
+            <input type="password" id="login-pass" required>
+            <button class="button full" type="button" onclick="loginUser(document.getElementById('login-user').value, document.getElementById('login-pass').value)">Login</button>
+        </div>
+        <p>Don't have an account? <a href="signup.html">Sign up here</a></p>
+    </div>
+</body>
+</html>

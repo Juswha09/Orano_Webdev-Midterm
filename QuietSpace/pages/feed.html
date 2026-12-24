@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Feed - QuietSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body class="app-page">
+    <aside class="sidebar">
+        <a class="logo" href="../index.html">QuietSpace</a>
+        <a href="feed.html">Home Feed</a>
+        <a href="profile.html">My Profile</a>
+        <a href="about.html">About</a>
+        <button class="button light" type="button" onclick="logoutUser()">Logout</button>
+    </aside>
+    <main class="content">
+        <h1>Home Feed</h1>
+        <p>Share what's on your mind.</p>
+        <section class="panel">
+            <textarea id="post-text" placeholder="Write a post..." maxlength="300"></textarea>
+            <button class="button" type="button" onclick="addPost()">Publish</button>
+        </section>
+        <h2>Recent Posts</h2>
+        <section id="post-list"></section>
+    </main>
+</body>
+</html>

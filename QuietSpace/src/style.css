@@ -1,0 +1,292 @@
+/* Basic page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f4;
+    color: #26352b;
+}
+
+a {
+    color: #28734a;
+    text-decoration: none;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #236640;
+}
+
+.topbar nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 18px;
+    background: #28734a;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #1d5938;
+}
+
+.button.light {
+    background: #e7f1e9;
+    color: #236640;
+}
+
+.full {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: 1050px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.small-title {
+    color: #28734a;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin: 12px 0;
+}
+
+.hero h1 span {
+    color: #28734a;
+}
+
+.hero-text p {
+    line-height: 1.7;
+}
+
+.hero-box {
+    width: 330px;
+    padding: 40px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #00000010;
+}
+
+.circle, .profile-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    background: #28734a;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #718076;
+}
+
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px #00000010;
+}
+
+.form-box h1 {
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8ce;
+    border-radius: 7px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-box button {
+    margin-top: 20px;
+}
+
+.message {
+    color: #28734a;
+    min-height: 18px;
+}
+
+.app-page {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 220px;
+    padding: 25px;
+    background: white;
+}
+
+.sidebar .logo {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    margin-top: 15px;
+}
+
+.content {
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+}
+
+.panel, .post {
+    margin: 18px 0;
+    padding: 22px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.post p {
+    line-height: 1.6;
+}
+
+.profile-circle {
+    width: 75px;
+    height: 75px;
+    font-size: 30px;
+}
+
+@media (max-width: 650px) {
+    .topbar, .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topbar nav {
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-box {
+        width: 100%;
+    }
+
+    .app-page {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        width: 100%;
+    }
+
+    .sidebar .logo {
+        width: 100%;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
+/* Make the layout work on smaller screens */
+@media screen and (max-width: 700px) {
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .topbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-box {
+        width: 100%;
+    }
+
+    .app-page {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
